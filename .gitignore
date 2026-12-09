@@ -5,4 +5,4 @@ __pycache__/
 .venv/
 
 # Runtime config / logs live in ~/.config, never here
-*.log
+*.logazkar-reminder/re/original_extracted/

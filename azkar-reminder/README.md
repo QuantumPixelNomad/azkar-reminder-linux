@@ -1,5 +1,15 @@
 # منبه الذاكرين — Athkar Reminder (Linux port)
 
+## بالعربية (ملخص)
+
+تطبيق لينكس أصلي (PySide6 / KDE يعمل في علبة النظام ويذكّرك دورياً بالأذكار مع
+التسجيل الصوتي الأصلي. الفترة قابلة للضبط (1–99 دقيقة، الافتراضي 10)، والإشعار هو
+وسيلة التذكير الأساسية على Wayland، مع نافذة إضافية اختيارية. الإعدادات تُحفظ في
+`~/.config/azkar-reminder/config.json`، ويوجد زر «اختبار الصوت» في لوحة البرنامج.
+التثبيت: `./install.sh` (قائمة تطبيقات + تشغيل تلقائي). التشغيل: `./run.sh`.
+
+## In English
+
 A native **Kubuntu/Linux** port of the 2001 Windows Delphi application
 **"منبه الذاكرين" (Thaker)** — a background reminder that periodically shows an
 Islamic remembrance (dhikr) and plays its recorded recitation.

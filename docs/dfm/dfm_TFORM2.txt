@@ -1,0 +1,37 @@
+[TForm2] Form2
+  Left = 192
+  Top = 107
+  BorderStyle = ident:bsNone
+  ClientHeight = 294
+  ClientWidth = 389
+  Color = ident:clBtnFace
+  Font.Charset = ident:DEFAULT_CHARSET
+  Font.Color = ident:clWindowText
+  Font.Height = 245
+  Font.Name = MS Sans Serif
+  Font.Style = set[]
+  FormStyle = ident:fsStayOnTop
+  OldCreateOrder = False
+  Position = ident:poDesktopCenter
+  PixelsPerInch = 96
+  TextHeight = 13
+  [TCoolForm] CoolForm1
+    left = 0
+    top = 0
+    width = 389
+    height = 294
+    Align = ident:alClient
+    AutoSize = True
+    Center = True
+    Picture.Data = <binary 342282b>
+    Transparent = True
+    Mask2 = <binary 692b>
+  [TNoShape] NoShape1
+    Left = 150
+    Top = 264
+    Width = 36
+    Height = 20
+    Bitmap.Data = <binary 2218b>
+    OnClick = ident:NoShape1Click
+    BitmapUp = <binary 2934b>
+    BitmapDown = <binary 2934b>

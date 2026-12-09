@@ -1,0 +1,32 @@
+[TStartupform] Startupform
+  Left = 267
+  Top = 160
+  AutoSize = True
+  BorderStyle = ident:bsNone
+  Caption = Startupform
+  ClientHeight = 130
+  ClientWidth = 350
+  Color = ident:clBtnFace
+  Font.Charset = ident:DEFAULT_CHARSET
+  Font.Color = ident:clWindowText
+  Font.Height = 245
+  Font.Name = MS Sans Serif
+  Font.Style = set[]
+  FormStyle = ident:fsStayOnTop
+  OldCreateOrder = False
+  Position = ident:poDesktopCenter
+  OnCloseQuery = ident:FormCloseQuery
+  PixelsPerInch = 96
+  TextHeight = 13
+  [TImage] Image1
+    Left = 0
+    Top = 0
+    Width = 350
+    Height = 130
+    AutoSize = True
+    Picture.Data = <binary 12907b>
+  [TTimer] Timer1
+    Interval = 5000
+    OnTimer = ident:Timer1Timer
+    Left = 72
+    Top = 48

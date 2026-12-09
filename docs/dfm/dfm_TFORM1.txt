@@ -1,0 +1,162 @@
+[TForm1] Form1
+  Left = 213
+  Top = 108
+  BorderStyle = ident:bsNone
+  Caption = Form1
+  ClientHeight = 191
+  ClientWidth = 389
+  Color = ident:clBtnFace
+  Font.Charset = ident:DEFAULT_CHARSET
+  Font.Color = ident:clWindowText
+  Font.Height = 245
+  Font.Name = MS Sans Serif
+  Font.Style = set[]
+  OldCreateOrder = False
+  WindowState = ident:wsMinimized
+  OnClose = ident:FormClose
+  OnCreate = ident:FormCreate
+  PixelsPerInch = 96
+  TextHeight = 13
+  [TCoolForm] CoolForm1
+    left = 0
+    top = 0
+    width = 389
+    height = 191
+    Align = ident:alClient
+    AutoSize = True
+    Center = True
+    Picture.Data = <binary 221226b>
+    Transparent = True
+    Mask2 = <binary 756b>
+  [TImgBtn] ImgBtn1
+    Left = 210
+    Top = 9
+    Width = 12
+    Height = 13
+    Picture.Data = <binary 390b>
+    Transparent = True
+    OnClick = ident:ImgBtn1Click
+    Pic.Data = <binary 390b>
+    PicDown.Data = <binary 390b>
+    PicUp.Data = <binary 390b>
+    Supported = True
+  [TImgBtn] ImgBtn2
+    Left = 229
+    Top = 10
+    Width = 10
+    Height = 10
+    Picture.Data = <binary 290b>
+    OnClick = ident:ImgBtn2Click
+    Pic.Data = <binary 290b>
+    PicDown.Data = <binary 290b>
+    PicUp.Data = <binary 290b>
+    Supported = True
+  [TImgBtn] ImgBtn3
+    Left = 248
+    Top = 9
+    Width = 13
+    Height = 13
+    Picture.Data = <binary 390b>
+    OnClick = ident:ImgBtn3Click
+    Pic.Data = <binary 390b>
+    PicDown.Data = <binary 426b>
+    PicUp.Data = <binary 426b>
+    Supported = True
+  [TALScrollingText] ALScrollingText1
+    Left = 47
+    Top = 170
+    Width = 314
+    Height = 13
+    Text = بسم الله الرحمن الرحيم وبه نستعين
+    Speed = 20
+    BackgroundColor = ident:cl3DDkShadow
+    Visible = True
+    Font.Charset = ident:DEFAULT_CHARSET
+    Font.Color = ident:clLime
+    Font.Height = 245
+    Font.Name = MS Sans Serif
+    Font.Style = set[]
+    ParentFont = False
+  [TOdometer] Odometer2
+    Left = 122
+    Top = 30
+    AnimationType = ident:atSynchronous
+    FrameInterval = 1
+    BaseType = ident:btDecimal
+    DigitCount = 2
+    IncTopToBottom = False
+    Value = 0
+  [TOdometer] Odometer3
+    Left = 62
+    Top = 55
+    AnimationType = ident:atSynchronous
+    FrameInterval = 5
+    BaseType = ident:btDecimal
+    DigitCount = 6
+    IncTopToBottom = False
+    Value = 0
+  [TOdometer] Odometer4
+    Left = 33
+    Top = 80
+    AnimationType = ident:atSynchronous
+    FrameInterval = 5
+    BaseType = ident:btDecimal
+    DigitCount = 8
+    IncTopToBottom = False
+    Value = 0
+  [TClock] Clock1
+    Left = 24
+    Top = 32
+    Width = 0
+    Height = 25
+    Visible = False
+    SecArrow = True
+    OnMinute = ident:Clock1Minute
+  [TSpinButton] SpinButton1
+    Left = 102
+    Top = 29
+    Width = 17
+    Height = 23
+    DownGlyph.Data = <binary 274b>
+    TabOrder = 0
+    UpGlyph.Data = <binary 274b>
+    OnDownClick = ident:SpinButton1DownClick
+    OnUpClick = ident:SpinButton1UpClick
+  [TCoolTrayIcon] CoolTrayIcon1
+    IconList = ident:ImageList1
+    CycleInterval = 0
+    Hint = منبه الذاكرين
+    ShowHint = True
+    Icon.Data = <binary 318b>
+    IconVisible = False
+    IconIndex = 0
+    PopupMenu = ident:PopupMenu1
+    LeftPopup = True
+    MinimizeToTray = True
+    OnDblClick = ident:CoolTrayIcon1DblClick
+    Left = 8
+    Top = 120
+  [TImageList] ImageList1
+    Left = 40
+    Top = 120
+    Bitmap = <binary 4390b>
+  [TPopupMenu] PopupMenu1
+    Left = 104
+    Top = 120
+    [TMenuItem] N1
+      Caption = تشغيل
+      OnClick = ident:N1Click
+    [TMenuItem] N2
+      Caption = تعطيل
+      OnClick = ident:N2Click
+    [TMenuItem] N3
+      Caption = لوحة البرنامج
+      OnClick = ident:N3Click
+    [TMenuItem] N4
+      Caption = عن البرنامج
+      OnClick = ident:N4Click
+    [TMenuItem] N5
+      Caption = -
+    [TMenuItem] N6
+      Caption = إنهاء
+      OnClick = ident:N6Click

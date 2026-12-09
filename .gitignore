@@ -4,8 +4,5 @@ __pycache__/
 *.egg-info/
 .venv/
 
-# Local reverse-engineering artifacts (large / internal; kept out of the repo)
-azkar-reminder/re/
-
 # Runtime config / logs live in ~/.config, never here
 *.log

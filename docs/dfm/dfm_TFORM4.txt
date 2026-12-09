@@ -1,0 +1,27 @@
+[TForm4] Form4
+  Left = 560
+  Top = 343
+  BorderStyle = ident:bsNone
+  Caption = Form4
+  ClientHeight = 145
+  ClientWidth = 104
+  Color = ident:clBtnFace
+  Font.Charset = ident:DEFAULT_CHARSET
+  Font.Color = ident:clWindowText
+  Font.Height = 245
+  Font.Name = MS Sans Serif
+  Font.Style = set[]
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  [TCoolForm] CoolForm1
+    left = 0
+    top = 0
+    width = 104
+    height = 145
+    Align = ident:alClient
+    DragMode = ident:dmAutomatic
+    Picture.Data = <binary 43842b>
+    Transparent = True
+    Draggable = False
+    Mask2 = <binary 308b>

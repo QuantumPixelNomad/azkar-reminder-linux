@@ -1,0 +1,53 @@
+[TForm3] Form3
+  Left = 274
+  Top = 143
+  BorderStyle = ident:bsNone
+  Caption = Form3
+  ClientHeight = 156
+  ClientWidth = 294
+  Color = ident:clBtnFace
+  Font.Charset = ident:DEFAULT_CHARSET
+  Font.Color = ident:clWindowText
+  Font.Height = 245
+  Font.Name = MS Sans Serif
+  Font.Style = set[]
+  OldCreateOrder = False
+  Position = ident:poMainFormCenter
+  PixelsPerInch = 96
+  TextHeight = 13
+  [TCoolForm] CoolForm1
+    left = 0
+    top = 0
+    width = 294
+    height = 156
+    Align = ident:alClient
+    Center = True
+    DragMode = ident:dmAutomatic
+    Picture.Data = <binary 137598b>
+    Transparent = True
+    Draggable = False
+    Mask2 = <binary 644b>
+  [TImgBtn] ImgBtn1
+    Left = 72
+    Top = 88
+    Width = 58
+    Height = 21
+    AutoSize = True
+    Picture.Data = <binary 3762b>
+    OnClick = ident:ImgBtn1Click
+    Pic.Data = <binary 3762b>
+    PicDown.Data = <binary 3762b>
+    PicUp.Data = <binary 3762b>
+    Supported = True
+  [TImgBtn] ImgBtn2
+    Left = 184
+    Top = 88
+    Width = 58
+    Height = 21
+    AutoSize = True
+    Picture.Data = <binary 3762b>
+    OnClick = ident:ImgBtn2Click
+    Pic.Data = <binary 3762b>
+    PicDown.Data = <binary 3762b>
+    PicUp.Data = <binary 3762b>
+    Supported = True

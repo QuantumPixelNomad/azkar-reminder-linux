@@ -1,0 +1,145 @@
+{
+  "app": "منبه الذاكرين",
+  "app_en": "Athkar Reminder (Thaker)",
+  "note": "The 23 remembrances shipped with the original Thaker v1 (2001), in order. Audio files are the original recitations extracted from MYDATA.BNC (11025 Hz, 8-bit mono WAV).",
+  "azkar": [
+    {
+      "id": 1,
+      "text": "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير",
+      "audio": "azkar_22.wav",
+      "meaning": "None has the right to be worshipped but Allah alone, without partner. His is the dominion and His is the praise, and He is over all things competent."
+    },
+    {
+      "id": 2,
+      "text": "سبحان الله وبحمده سبحان الله وبحمده",
+      "audio": "azkar_00.wav",
+      "meaning": "Glory be to Allah and His is the praise; glory be to Allah and His is the praise."
+    },
+    {
+      "id": 3,
+      "text": "بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم",
+      "audio": "azkar_01.wav",
+      "meaning": "In the name of Allah, with whose name nothing in the earth or the heavens can cause harm, and He is the All-Hearing, the All-Knowing."
+    },
+    {
+      "id": 4,
+      "text": "أعوذ بكلمات الله التامات من شر ما خلق",
+      "audio": "azkar_02.wav",
+      "meaning": "I seek refuge in the perfect words of Allah from the evil of what He has created."
+    },
+    {
+      "id": 5,
+      "text": "رضيت بالله ربا وبالإسلام دينا وبمحمد صلى الله عليه وسلم نبيا رسولا",
+      "audio": "azkar_03.wav",
+      "meaning": "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad (peace be upon him) as my Prophet and Messenger."
+    },
+    {
+      "id": 6,
+      "text": "يا حي يا قيوم بك أستغيث، فأصلح لي شأني ولا تكلني إلى نفسي طرقة عين",
+      "audio": "azkar_04.wav",
+      "meaning": "O Ever-Living, O Self-Sustaining, in You I seek aid; set my affairs right for me and do not leave me to myself for the blink of an eye."
+    },
+    {
+      "id": 7,
+      "text": "اللهم عافني في بدني اللهم عافني في سمعي اللهم عافني في بصري لا إله إلا أنت",
+      "audio": "azkar_05.wav",
+      "meaning": "O Allah, grant me health in my body; O Allah, grant me health in my hearing; O Allah, grant me health in my sight. None has the right to be worshipped but You."
+    },
+    {
+      "id": 8,
+      "text": "اللهم إني أسألك علما نافعا ورزقا طيبا وعملا متقبلا",
+      "audio": "azkar_06.wav",
+      "meaning": "O Allah, I ask You for beneficial knowledge, wholesome provision, and deeds that are accepted."
+    },
+    {
+      "id": 9,
+      "text": "اللهم أنت ربي لا إله إلا أنت، خلقتني وأنا عبدك وأنا على عهدك ووعدك ما استطعت أعوذ بك من شر ما صنعت أبوء لك بنعمتك علي وأبوء لك بذنبي فاغفر لي فإنه لا يغفر الذنوب إلا أنت",
+      "audio": "azkar_07.wav",
+      "meaning": "O Allah, You are my Lord; none has the right to be worshipped but You. You created me and I am Your servant. I keep Your covenant and promise as much as I am able. I seek refuge in You from the evil of what I have done. I acknowledge Your favor upon me and I acknowledge my sin, so forgive me, for none forgives sins but You."
+    },
+    {
+      "id": 10,
+      "text": "اللهم صلي على محمد وعلى آل محمد كما صليت على آل إبراهيم إنك حميد مجيد، اللهم بارك على محمد وعلى آل محمد كما باركت على آل إبراهيم إنك حميد مجيد",
+      "audio": "azkar_08.wav",
+      "meaning": "O Allah, send prayers upon Muhammad and the family of Muhammad as You sent prayers upon the family of Ibrahim; You are Praiseworthy, Glorious. O Allah, bless Muhammad and the family of Muhammad as You blessed the family of Ibrahim; You are Praiseworthy, Glorious."
+    },
+    {
+      "id": 11,
+      "text": "اللهم إنا نسألك موجبات رحمتك وعزائم مغفرتك والسلامة من كل إثم والغنيمة من كل بر والفوز بالجنة والنجاة من النار",
+      "audio": "azkar_09.wav",
+      "meaning": "O Allah, we ask You for that which earns Your mercy, the resolves of Your forgiveness, safety from every sin, the gain of every good, success in attaining Paradise, and deliverance from the Fire."
+    },
+    {
+      "id": 12,
+      "text": "سبحان ربك رب العزة عما يصفون وسلام على المرسلين والحمد لله رب العالمين",
+      "audio": "azkar_10.wav",
+      "meaning": "Glory be to your Lord, the Lord of Might, above what they describe. Peace be upon the messengers, and praise be to Allah, Lord of the worlds."
+    },
+    {
+      "id": 13,
+      "text": "اللهم اجعلني من التوابين واجعلني من المتطهرين",
+      "audio": "azkar_11.wav",
+      "meaning": "O Allah, make me among those who repent and make me among those who purify themselves."
+    },
+    {
+      "id": 14,
+      "text": "لا حول ولا قوة إلا بالله",
+      "audio": "azkar_12.wav",
+      "meaning": "There is no might nor power except with Allah."
+    },
+    {
+      "id": 15,
+      "text": "الله أكبر الله أكبر",
+      "audio": "azkar_13.wav",
+      "meaning": "Allah is the Greatest; Allah is the Greatest."
+    },
+    {
+      "id": 16,
+      "text": "ربنا ولك الحمد، حمدا كثيرا طيبا مباركا فيه",
+      "audio": "azkar_14.wav",
+      "meaning": "Our Lord, to You belongs praise — abundant, good, and blessed praise."
+    },
+    {
+      "id": 17,
+      "text": "سبحان رب الأعلى سبحان رب الأعلى",
+      "audio": "azkar_15.wav",
+      "meaning": "Glory be to my Lord, the Most High; glory be to my Lord, the Most High."
+    },
+    {
+      "id": 18,
+      "text": "سبحانك اللهم ربنا وبحمدك اللهم اغفر لي",
+      "audio": "azkar_16.wav",
+      "meaning": "Glory be to You, O Allah, our Lord, and Your is the praise. O Allah, forgive me."
+    },
+    {
+      "id": 19,
+      "text": "اللهم اغفر لي وارحمنى واهدني واجبرني وعافني وارزقني وارفعني",
+      "audio": "azkar_17.wav",
+      "meaning": "O Allah, forgive me, have mercy on me, guide me, restore me, grant me health, provide for me, and raise me."
+    },
+    {
+      "id": 20,
+      "text": "اللهم اغفر لي ما قدمت وما أخرت وما أسررت وما أعلنت ما أسرفت وما أنت أعلم به منى أنت المقدم وأنت المؤخر لا إله إلا أنت",
+      "audio": "azkar_18.wav",
+      "meaning": "O Allah, forgive me what I have sent ahead and what I have left behind, what I have concealed and what I have declared, what I have done in excess, and what You know better than I. You are the One who brings forward and the One who delays. None has the right to be worshipped but You."
+    },
+    {
+      "id": 21,
+      "text": "استغفر الله استغفر الله استغفر الله",
+      "audio": "azkar_19.wav",
+      "meaning": "I seek the forgiveness of Allah; I seek the forgiveness of Allah; I seek the forgiveness of Allah."
+    },
+    {
+      "id": 22,
+      "text": "سبحان الملك القدوس سبحان الملك القدوس",
+      "audio": "azkar_20.wav",
+      "meaning": "Glory be to the King, the Most Holy; glory be to the King, the Most Holy."
+    },
+    {
+      "id": 23,
+      "text": "يا حي يا قيوم بك استغيث فأصلح لي شأني كله ولا تكلني إلى نفسي طرفة عين",
+      "audio": "azkar_21.wav",
+      "meaning": "O Ever-Living, O Self-Sustaining, in You I seek aid; set all my affairs right for me and do not leave me to myself for the blink of an eye."
+    }
+  ]
+}

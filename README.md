@@ -83,3 +83,17 @@ python3 extract_iyz.py original/installer ./out
 ```
 Reproduces `Thaker.exe`, `Mydata.bnc`, `Config.dat`, `setup.iss`, etc., with exact
 size verification.
+
+## الترخيص | License
+
+**بالعربية:** الكود الجديد والوثائق مرخّصة تحت **0BSD (Zero-Clause BSD)** — أكثر
+التراخيص تحرراً والمعتمدة من OSI: استخدام ونسخ وتعديل وتوزيع لأي غرض **بدون أي
+شروط** (ولا حتى نسب العمل). الملفات الأصلية في `original/` عملٌ لمؤلفها الأصلي
+(2001) ولا يشملها هذا الترخيص؛ وهي برنامج مجاني كان مؤلفه يشجع على نشره مجاناً.
+التفاصيل في [`LICENSING.md`](LICENSING.md).
+
+**In English:** the new code and docs are under **0BSD (Zero-Clause BSD)** — the
+most permissive OSI-approved license: use, copy, modify, distribute for any
+purpose with **no conditions** (not even attribution). The original files in
+`original/` are the original author's (2001) freeware, not covered by this grant;
+their author encouraged free sharing. Details: [`LICENSING.md`](LICENSING.md).

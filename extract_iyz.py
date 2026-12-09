@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: 0BSD
 """
 Extractor for the 'SmartSetup' Delphi installer archive (.iyz / .idx) used by
 "منبه الذاكرين" (Thaker).

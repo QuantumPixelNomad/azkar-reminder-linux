@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: 0BSD
 """
 منبه الذاكرين — Athkar Reminder (Thaker)
 Native Kubuntu/Linux port of the 2001 Delphi Windows application.
